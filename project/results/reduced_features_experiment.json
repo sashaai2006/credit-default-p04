@@ -1,0 +1,61 @@
+{
+  "experiment": "23_to_17_features",
+  "removed_features": [
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6"
+  ],
+  "selection_metric": "roc_auc",
+  "reused_best_params": true,
+  "holdout_used": false,
+  "models": {
+    "log_reg": {
+      "roc_auc_23": 0.7272,
+      "roc_auc_17": 0.6645,
+      "roc_auc_difference": 0.0627,
+      "roc_auc_difference_folds": [
+        0.0758,
+        0.0652,
+        0.0574,
+        0.0485,
+        0.0664
+      ],
+      "average_precision_23": 0.5072,
+      "average_precision_17": 0.3448,
+      "average_precision_difference": 0.1624
+    },
+    "tree": {
+      "roc_auc_23": 0.7691,
+      "roc_auc_17": 0.7040,
+      "roc_auc_difference": 0.0652,
+      "roc_auc_difference_folds": [
+        0.0496,
+        0.0657,
+        0.0653,
+        0.0718,
+        0.0734
+      ],
+      "average_precision_23": 0.5306,
+      "average_precision_17": 0.4050,
+      "average_precision_difference": 0.1256
+    },
+    "catboost": {
+      "roc_auc_23": 0.7848,
+      "roc_auc_17": 0.7360,
+      "roc_auc_difference": 0.0488,
+      "roc_auc_difference_folds": [
+        0.0434,
+        0.0460,
+        0.0516,
+        0.0476,
+        0.0553
+      ],
+      "average_precision_23": 0.5626,
+      "average_precision_17": 0.4629,
+      "average_precision_difference": 0.0997
+    }
+  }
+}
